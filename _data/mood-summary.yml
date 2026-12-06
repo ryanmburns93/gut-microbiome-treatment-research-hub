@@ -50,8 +50,13 @@
   depressed: 3.3
   elevated: 2.5
   sleep: 13.8
-- period: "October 1–25"
-  days: 25
-  depressed: 3.0
-  elevated: 2.8
-  sleep: 12.0
+- period: "October"
+  days: 31
+  depressed: 2.9
+  elevated: 2.9
+  sleep: 10.5
+- period: "November"
+  days: 30
+  depressed: 2.3
+  elevated: 3.1
+  sleep: 7.2

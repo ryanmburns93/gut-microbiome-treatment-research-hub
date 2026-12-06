@@ -79,7 +79,7 @@
 		var total = panels.reduce(function (s, p) { return s + p.height + m.top + m.bottom; }, 0) + AXIS_H;
 
 		var svg = el('svg', { viewBox: '0 0 ' + width + ' ' + total, width: width, height: total, role: 'img',
-			'aria-label': 'Line charts of Monica\'s daily mood ratings and hours of sleep from January to October 2026, with FMT doses marked. A table of averages by period follows.' }, root);
+			'aria-label': 'Line charts of Monica\'s daily mood ratings and hours of sleep from January to November 2026, with FMT doses marked. A table of averages by period follows.' }, root);
 
 		var y0 = 0, bands = [];
 		panels.forEach(function (p) {
