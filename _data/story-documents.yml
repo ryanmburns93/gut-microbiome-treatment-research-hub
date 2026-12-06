@@ -16,9 +16,9 @@
   kind: Timeline
   summary: Self-reported ratings and hours slept, shown in the chart above with averages by period.
 - title: FMT dosing log
-  date: Feb to Oct 2026
+  date: Feb to Nov 2026
   kind: Clinical notes
-  summary: Twenty-two capsule doses from February 4 to October 17, marked on the chart.
+  summary: Twenty-four capsule doses from February 4 to November 3, marked on the chart.
 - title: Follow-up gut microbiome test (Jona)
   date: Apr 28, 2026
   kind: Lab results
